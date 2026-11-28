@@ -90,6 +90,15 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 2rem;height:60px;d
 .tl-company{font-size:1.15rem;color:var(--accent);font-weight:600;margin-bottom:0.2rem;}
 .tl-meta{font-size:0.9rem;color:var(--muted);margin-bottom:0.6rem;}
 .tl-impact{font-size:1rem;color:var(--accent);font-style:italic;margin-bottom:0.75rem;line-height:1.5;}
+.tl-steps{margin:0.2rem 0 0.9rem;}
+.tl-step{position:relative;padding-left:1.5rem;padding-bottom:0.75rem;}
+.tl-step:last-child{padding-bottom:0;}
+.tl-step::before{content:'';position:absolute;left:0;top:0.5rem;width:7px;height:7px;border-radius:50%;background:var(--border);border:2px solid var(--muted);}
+.tl-step.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 6px rgba(196,149,53,0.5);}
+.tl-step:not(:last-child)::after{content:'';position:absolute;left:5px;top:1.3rem;bottom:0.1rem;width:1px;background:var(--muted);opacity:0.5;}
+.tl-step-role{font-size:1.1rem;font-weight:600;color:var(--text);line-height:1.4;}
+.tl-step.now .tl-step-role{color:var(--accent);}
+.tl-step-date{font-size:0.88rem;color:var(--muted);}
 .tl-content ul{padding-left:1.25rem;}
 .tl-content li{font-size:0.97rem;color:var(--muted);line-height:1.7;margin-bottom:0.4rem;}
 .tl-content li strong{color:var(--text);}
@@ -309,7 +318,7 @@ footer{position:fixed;bottom:0;left:0;right:0;z-index:150;height:52px;display:fl
       <div class="about-grid">
         <div class="about-text exp-card">
           <p>Most people never think about what happens before a chip reaches their devices. I do.</p>
-          <p>I&rsquo;m a Product Development Engineer at AMD, the last stop before silicon ships to the world. Extreme temperatures, edge voltages, failure modes: if it can break a chip, I&rsquo;ve probably induced it on purpose. Got in as an intern. Never left. Along the way I did research at NTU that cut on-chip network latency by 45% and made it into a paper.</p>
+          <p>I&rsquo;m a Product Development Engineer 2 at AMD, the last stop before silicon ships to the world. Extreme temperatures, edge voltages, failure modes: if it can break a chip, I&rsquo;ve probably induced it on purpose. Got in as an intern. Never left. Along the way I did research at NTU that cut on-chip network latency by 45% and made it into a paper.</p>
           <p>Off the clock: perpetually planning the next trip, chasing good food in every city I haven&rsquo;t been to yet, lifting things and putting them back down, and recently got into bouldering &mdash; turns out every wall is just a puzzle with bruises.</p>
         </div>
         <div class="about-cards">
@@ -317,7 +326,7 @@ footer{position:fixed;bottom:0;left:0;right:0;z-index:150;height:52px;display:fl
             <div class="about-card-header">
               <div>
                 <div class="about-card-label">Current Role</div>
-                <div class="about-card-value">Product Development Engineer</div>
+                <div class="about-card-value">Product Development Engineer 2</div>
                 <div class="about-card-sub">AMD</div>
               </div>
               <img src="amd-logo.png" class="about-card-logo" alt="AMD">
@@ -367,9 +376,18 @@ footer{position:fixed;bottom:0;left:0;right:0;z-index:150;height:52px;display:fl
           <div class="tl-date">Sep 2025 &ndash; Present</div>
           <div class="tl-track"><div class="tl-dot now"></div><div class="tl-line"></div></div>
           <div class="tl-content exp-card">
-            <div class="tl-role">Product Development Engineer</div>
-            <div class="tl-company">AMD</div>
+            <div class="tl-role">AMD</div>
             <div class="tl-meta">📍 Singapore</div>
+            <div class="tl-steps">
+              <div class="tl-step now">
+                <div class="tl-step-role">Product Development Engineer 2</div>
+                <div class="tl-step-date">Dec 2026 &ndash; Present</div>
+              </div>
+              <div class="tl-step">
+                <div class="tl-step-role">Product Development Engineer 1</div>
+                <div class="tl-step-date">Sep 2025 &ndash; Nov 2026</div>
+              </div>
+            </div>
             <div class="tl-impact">The last checkpoint before a chip ships. Characterization, test automation, and failure analysis at AMD.</div>
             <ul>
               <li>Part of the System-Level Test team, owning characterization of silicon during the SLT phase &mdash; validating performance, reliability, and production readiness.</li>
